@@ -40,6 +40,7 @@ A web-based Employee Management System developed using **Java, Spring Boot, and 
 ### 8. Salary Report
 [![Salary Report](screenshots/salary-report.png)](https://github.com/ABHISHEK-GD/Employee-Management-System/blob/bcb074cd492ce769b2e567a27f82ce631360c85e/Report%20by%20Salary.png)
 
+
 ## Technologies Used
 
 - **Backend:** Java 21, Spring Boot
