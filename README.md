@@ -17,19 +17,19 @@ A web-based Employee Management System developed using **Java, Spring Boot, and 
 ## Screenshots
 
 ### 1. Dashboard
-![Dashboard](screenshots/dashboard.png)
+[![Dashboard](screenshots/dashboard.png)](https://github.com/ABHISHEK-GD/Employee-Management-System/blob/edc66c2e7b47ca152ac9d9862f18a055e3f3e945/Dashboard.png)
 
 ### 2. Employee List
-![Employee List](screenshots/employee-list.png)
+[![Employee List](screenshots/employee-list.png)](https://github.com/ABHISHEK-GD/Employee-Management-System/blob/edc66c2e7b47ca152ac9d9862f18a055e3f3e945/Employee%20List.png)
 
 ### 3. Add Employee
-![Add Employee](screenshots/add-employee.png)
+[![Add Employee](screenshots/add-employee.png)](https://github.com/ABHISHEK-GD/Employee-Management-System/blob/edc66c2e7b47ca152ac9d9862f18a055e3f3e945/Add%20Employee.png)
 
 ### 4. Update Employee
 ![Update Employee](screenshots/update-employee.png)
 
-### 5. Employee Details
-![Employee Details](screenshots/employee-details.png)
+### 5. Delete Employee
+[![Employee Details](screenshots/employee-details.png)](https://github.com/ABHISHEK-GD/Employee-Management-System/blob/edc66c2e7b47ca152ac9d9862f18a055e3f3e945/Delete%20Employee.png)
 
 ### 6. Name Prefix Search Report
 ![Name Prefix Search Report](screenshots/name-prefix-search.png)
