@@ -4,16 +4,46 @@ A web-based Employee Management System developed using **Java, Spring Boot, and 
 
 ## Features
 
+- Dashboard to view employee management information
+- View the complete employee list
 - Add new employee records
-- View employee details
 - Update existing employee information
-- Delete employee records
+- View detailed employee information
+- Search employees using name prefix
+- Generate employee experience reports
+- Generate employee salary reports
 - Store employee data in a MySQL database
+
+## Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Employee List
+![Employee List](screenshots/employee-list.png)
+
+### 3. Add Employee
+![Add Employee](screenshots/add-employee.png)
+
+### 4. Update Employee
+![Update Employee](screenshots/update-employee.png)
+
+### 5. Employee Details
+![Employee Details](screenshots/employee-details.png)
+
+### 6. Name Prefix Search Report
+![Name Prefix Search Report](screenshots/name-prefix-search.png)
+
+### 7. Experience Report
+![Experience Report](screenshots/experience-report.png)
+
+### 8. Salary Report
+![Salary Report](screenshots/salary-report.png)
 
 ## Technologies Used
 
 - **Backend:** Java 21, Spring Boot
-- **Frontend:** HTML, CSS, JavaScript
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap 5
 - **Database:** MySQL 8.0
 - **Build Tool:** Apache Maven
 - **IDE:** Visual Studio Code
@@ -25,6 +55,7 @@ Employee_Management_System/
 │
 ├── database/       # Database files
 ├── docs/           # Project documentation
+├── screenshots/    # Application screenshots
 ├── src/            # Application source code
 ├── .gitignore
 ├── pom.xml
