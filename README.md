@@ -26,19 +26,19 @@ A web-based Employee Management System developed using **Java, Spring Boot, and 
 [![Add Employee](screenshots/add-employee.png)](https://github.com/ABHISHEK-GD/Employee-Management-System/blob/edc66c2e7b47ca152ac9d9862f18a055e3f3e945/Add%20Employee.png)
 
 ### 4. Update Employee
-![Update Employee](screenshots/update-employee.png)
+[![Update Employee](screenshots/update-employee.png)](https://github.com/ABHISHEK-GD/Employee-Management-System/blob/bcb074cd492ce769b2e567a27f82ce631360c85e/Update%20Employee.png)
 
 ### 5. Delete Employee
 [![Employee Details](screenshots/employee-details.png)](https://github.com/ABHISHEK-GD/Employee-Management-System/blob/edc66c2e7b47ca152ac9d9862f18a055e3f3e945/Delete%20Employee.png)
 
 ### 6. Name Prefix Search Report
-![Name Prefix Search Report](screenshots/name-prefix-search.png)
+[![Name Prefix Search Report](screenshots/name-prefix-search.png)](https://github.com/ABHISHEK-GD/Employee-Management-System/blob/bcb074cd492ce769b2e567a27f82ce631360c85e/Report%20by%20Name.png)
 
 ### 7. Experience Report
-![Experience Report](screenshots/experience-report.png)
+[![Experience Report](screenshots/experience-report.png)](https://github.com/ABHISHEK-GD/Employee-Management-System/blob/bcb074cd492ce769b2e567a27f82ce631360c85e/Report%20by%20Experience.png)
 
 ### 8. Salary Report
-![Salary Report](screenshots/salary-report.png)
+[![Salary Report](screenshots/salary-report.png)](https://github.com/ABHISHEK-GD/Employee-Management-System/blob/bcb074cd492ce769b2e567a27f82ce631360c85e/Report%20by%20Salary.png)
 
 ## Technologies Used
 
