@@ -129,6 +129,63 @@ mvn spring-boot:run
 ```text
 http://localhost:8080
 ```
+API Endpoints
+
+Base URL: /api/v1/employees
+
+HTTP Method
+
+Endpoint
+
+Description
+
+GET
+
+/api/v1/employees
+
+Retrieve all employees
+
+GET
+
+/api/v1/employees/{id}
+
+Retrieve an employee by ID
+
+POST
+
+/api/v1/employees
+
+Add a new employee
+
+PUT
+
+/api/v1/employees/{id}
+
+Update employee details
+
+DELETE
+
+/api/v1/employees/{id}
+
+Delete an employee
+
+GET
+
+/api/v1/employees/reports/prefix?letter=A
+
+Generate name prefix report
+
+GET
+
+/api/v1/employees/reports/experience?years=5
+
+Generate experience report
+
+GET
+
+/api/v1/employees/reports/salary?minSalary=30000
+
+Generate salary report
 
 ## Author
 
