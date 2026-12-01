@@ -41,10 +41,6 @@ A web-based Employee Management System developed using **Java, Spring Boot, and 
 ### 8. Salary Report
 ![Salary Report](Report%20by%20Salary.png)
 
-9.DEmo
-![![Add Employee](Add%20Employee.png)
-## Technologies Used
-
 - **Backend:** Java 21, Spring Boot
 - **Frontend:** HTML5, CSS3, JavaScript, Bootstrap 5
 - **Database:** MySQL 8.0
